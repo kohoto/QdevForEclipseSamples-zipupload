@@ -1,0 +1,16 @@
+テストクラス,テストメソッド,テスト内容,期待結果,テストデータ
+PartTest,testConstructor,Partオブジェクトの生成テスト,全フィールドが正しく設定される,"ID:P001,名前:ネジ,カテゴリ:金具,数量:100,価格:10.5"
+PartTest,testSetQuantity,数量設定テスト,数量が正しく更新される,新数量:200
+PartTest,testToTableRow,テーブル行変換テスト,5要素の配列が返される,配列長:5
+PartManagementGUITest,testAddPart,部品追加テスト,部品がMapに追加される,部品ID:P001
+PartManagementGUITest,testDeletePart,部品削除テスト,部品がMapから削除される,部品ID:P001
+PartManagementGUITest,testPartsMapInitialization,Map初期化テスト,空のMapが作成される,サイズ:0
+
+実行方法
+1. JUnit 5ライブラリをプロジェクトに追加
+2. テストクラスを右クリック → Run As → JUnit Test
+3. 結果をJUnit Viewで確認
+
+必要なライブラリ
+junit-jupiter-api-5.x.x.jar
+junit-jupiter-engine-5.x.x.jar

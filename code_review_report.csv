@@ -1,0 +1,11 @@
+カテゴリ,重要度,問題,場所,詳細,改善提案
+セキュリティ,高,ファイル操作脆弱性,saveToFile/loadFromFile,パストラバーサル攻撃可能,ファイルパス検証追加
+セキュリティ,高,デシリアライゼーション攻撃,loadFromFile,信頼できないデータ読込,入力検証とホワイトリスト
+セキュリティ,中,CSVインジェクション,saveCSV,ユーザー入力未検証,データサニタイズ
+品質,高,文字列比較バグ,deletePart 85行目,==でString比較,Objects.equals使用
+品質,高,配列境界エラー,loadCSV 147行目,Off-by-oneエラー,ループ条件修正 i < lines.length
+品質,中,NPE可能性,loadSelectedPart,null参照アクセス,null チェック追加
+品質,低,例外処理,全般,汎用的なcatch,具体的な例外処理
+テスト,中,テストカバレッジ不足,PartManagementGUITest,GUI操作テストなし,MockMvcでUI テスト追加
+アーキテクチャ,中,責任分離不足,PartManagementGUI,GUI とビジネスロジック混在,Service層分離
+パフォーマンス,低,メモリ使用量,HashMap使用,大量データで問題,ページング実装検討
